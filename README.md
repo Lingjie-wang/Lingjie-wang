@@ -5,7 +5,7 @@
 
 
 
-<p align="center">  How to reach me 📧 2820402607@qq.com OR 📧2820402607l@gmail.com 
+<p align="center">  How to reach me 📧 lingjiewang@mail.sdu.edu.cn OR 📧2820402607l@gmail.com 
 
 <p align="center"><img width="300" height="200" src="https://github.com/Lingjie-wang/Lingjie-wang/blob/main/assets/shake-hands.gif"/> </div>
 
